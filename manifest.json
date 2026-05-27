@@ -1,0 +1,9 @@
+{
+  "id": "mjml-reader",
+  "name": "MJML Reader",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Open and preview .mjml email templates as rendered HTML, compiled live in the editor.",
+  "author": "Johan Adda",
+  "isDesktopOnly": true
+}
