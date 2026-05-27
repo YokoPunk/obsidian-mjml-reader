@@ -1,6 +1,6 @@
 {
   "name": "obsidian-mjml-reader",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Obsidian plugin that renders .mjml email templates as HTML, compiled live.",
   "main": "main.js",
   "scripts": {
@@ -12,9 +12,8 @@
   "license": "MIT",
   "devDependencies": {
     "@types/node": "^20.11.0",
-    "builtin-modules": "^3.3.0",
     "esbuild": "^0.20.0",
-    "obsidian": "latest",
+    "obsidian": "1.12.3",
     "typescript": "^5.4.0"
   },
   "dependencies": {
